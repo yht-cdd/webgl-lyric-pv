@@ -139,15 +139,26 @@ python templates/analyze_audio.py analysis.wav out/
 
 ---
 
-## 案例音频
+## 案例音频与歌词
 
-仓库**不包含**歌曲音频（版权）。两个案例的分析脚本读取自己解码的 wav：
+两个案例的**完整源音频与 LRC 已随仓库提供**，可直接复现全部分析：
+
+| 案例 | 音频 | LRC | 时长 |
+|---|---|---|---|
+| Umbrella | `cases/umbrella/audio/umbrella.mp3`（MP3 320kbps / 10.9MB） | `cases/umbrella/lyrics/umbrella.lrc`（行级）、`umbrella_enhanced.lrc`（逐字） | 285.68s |
+| 雨爱 | `cases/yuuai/audio/yuuai.mp3`（MP3 320kbps / 9.94MB） | `cases/yuuai/雨爱 - 杨丞琳.lrc`（行级） | 260.48s |
+
+重新跑分析：
 
 ```bash
-ffmpeg -i "你的音频.mp3" -ac 1 -ar 32000 -c:a pcm_s16le cases/umbrella/umbrella_32k_mono.wav
+# 1) 转单声道 32kHz
+ffmpeg -i cases/umbrella/audio/umbrella.mp3 -ac 1 -ar 32000 -c:a pcm_s16le cases/umbrella/umbrella_32k_mono.wav
+
+# 2) 跑分析
+python templates/analyze_audio.py cases/umbrella/umbrella_32k_mono.wav cases/umbrella/data
 ```
 
-数据文件（`envelope_60fps.json`、`structure_final.json`）已包含在仓库内，可以直接复用。
+已预计算的数据文件（`envelope_60fps.json`、`structure_final.json`、`bpm_v2.json`）在 `cases/*/data/` 与 `cases/yuuai/analysis/`，不必重跑也能直接用。
 
 ---
 
