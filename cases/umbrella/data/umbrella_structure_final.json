@@ -1,0 +1,99 @@
+{
+  "duration_sec": 285.676,
+  "music_end_sec": 281.75,
+  "bpm": 79.0,
+  "bar_sec": 3.038,
+  "beat_sec": 0.7595,
+  "bar_frames_60fps": 182.28,
+  "beat_frames_60fps": 45.57,
+  "total_bars": 92.74,
+  "loop_period_sec": 121.5,
+  "drops": [
+    {
+      "start": 79.45,
+      "end": 107.19,
+      "len": 27.74,
+      "label": "DROP 1 / instrumental"
+    },
+    {
+      "start": 200.65,
+      "end": 254.39,
+      "len": 53.74,
+      "label": "DROP 2 / final"
+    }
+  ],
+  "structure": [
+    {
+      "start": 0.0,
+      "end": 3.0,
+      "len": 3.0,
+      "label": "silence head"
+    },
+    {
+      "start": 3.0,
+      "end": 11.42,
+      "len": 8.42,
+      "label": "intro"
+    },
+    {
+      "start": 11.42,
+      "end": 34.96,
+      "len": 23.54,
+      "label": "verse 1"
+    },
+    {
+      "start": 36.62,
+      "end": 79.45,
+      "len": 42.83,
+      "label": "chorus 1"
+    },
+    {
+      "start": 79.45,
+      "end": 107.19,
+      "len": 27.74,
+      "label": "DROP 1 (no vocal)"
+    },
+    {
+      "start": 107.19,
+      "end": 133.32,
+      "len": 26.13,
+      "label": "chorus 2"
+    },
+    {
+      "start": 133.32,
+      "end": 156.48,
+      "len": 23.16,
+      "label": "verse 2"
+    },
+    {
+      "start": 156.48,
+      "end": 200.65,
+      "len": 44.17,
+      "label": "chorus 3 + build"
+    },
+    {
+      "start": 200.65,
+      "end": 254.39,
+      "len": 53.74,
+      "label": "DROP 2 (no vocal)"
+    },
+    {
+      "start": 254.39,
+      "end": 271.81,
+      "len": 17.42,
+      "label": "outro vocal"
+    },
+    {
+      "start": 271.81,
+      "end": 281.75,
+      "len": 9.94,
+      "label": "outro ambient"
+    },
+    {
+      "start": 281.75,
+      "end": 285.6761875,
+      "len": 3.93,
+      "label": "silence tail"
+    }
+  ]
+}

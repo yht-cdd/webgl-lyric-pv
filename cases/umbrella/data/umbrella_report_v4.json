@@ -1,0 +1,540 @@
+{
+  "duration": 285.676,
+  "tempo": {
+    "bpm_from_lrc_gridfit": 20.25,
+    "grid_period_sec": 2.963,
+    "grid_rmse": 0.2008,
+    "bpm_from_onset_autocorr": 19.74,
+    "bpm_from_lrc_intervals": 19.97,
+    "frames_per_bar_60fps": 177.78
+  },
+  "lrc_alignment": {
+    "n": 48,
+    "median": 0.068,
+    "mean_abs": 0.334,
+    "p90_abs": 0.759,
+    "max_abs": 1.016
+  },
+  "lrc_rows": [
+    {
+      "t": 11.42,
+      "text": "You have my heart",
+      "onset": 13.82,
+      "offset": 2.404,
+      "abs_offset": 2.404,
+      "within_1s2": false
+    },
+    {
+      "t": 13.6,
+      "text": "We'll never be worlds apart",
+      "onset": 13.82,
+      "offset": 0.224,
+      "abs_offset": 0.224,
+      "within_1s2": true
+    },
+    {
+      "t": 16.73,
+      "text": "Maybe in magazines",
+      "onset": 17.18,
+      "offset": 0.446,
+      "abs_offset": 0.446,
+      "within_1s2": true
+    },
+    {
+      "t": 19.91,
+      "text": "But you'll still be my star",
+      "onset": 19.9,
+      "offset": -0.014,
+      "abs_offset": 0.014,
+      "within_1s2": true
+    },
+    {
+      "t": 22.91,
+      "text": "Baby, 'cause in the dark",
+      "onset": 22.94,
+      "offset": 0.026,
+      "abs_offset": 0.026,
+      "within_1s2": true
+    },
+    {
+      "t": 25.96,
+      "text": "You can't see shiny cars",
+      "onset": 25.98,
+      "offset": 0.016,
+      "abs_offset": 0.016,
+      "within_1s2": true
+    },
+    {
+      "t": 28.92,
+      "text": "And that's when you need me there",
+      "onset": 29.02,
+      "offset": 0.096,
+      "abs_offset": 0.096,
+      "within_1s2": true
+    },
+    {
+      "t": 31.95,
+      "text": "With you I'll always share",
+      "onset": 31.89,
+      "offset": -0.062,
+      "abs_offset": 0.062,
+      "within_1s2": true
+    },
+    {
+      "t": 34.96,
+      "text": "Because",
+      "onset": 35.08,
+      "offset": 0.12,
+      "abs_offset": 0.12,
+      "within_1s2": true
+    },
+    {
+      "t": 36.62,
+      "text": "When the sun shine, we'll shine together",
+      "onset": 36.06,
+      "offset": -0.564,
+      "abs_offset": 0.564,
+      "within_1s2": true
+    },
+    {
+      "t": 40.1,
+      "text": "Told you I'll be here forever",
+      "onset": 40.23,
+      "offset": 0.132,
+      "abs_offset": 0.132,
+      "within_1s2": true
+    },
+    {
+      "t": 42.73,
+      "text": "Said I'll always be your friend",
+      "onset": 42.16,
+      "offset": -0.57,
+      "abs_offset": 0.57,
+      "within_1s2": true
+    },
+    {
+      "t": 45.9,
+      "text": "Took an oath and I'm stick it out till the e",
+      "onset": 46.1,
+      "offset": 0.204,
+      "abs_offset": 0.204,
+      "within_1s2": true
+    },
+    {
+      "t": 48.63,
+      "text": "Now that it's raining more than ever",
+      "onset": 49.38,
+      "offset": 0.746,
+      "abs_offset": 0.746,
+      "within_1s2": true
+    },
+    {
+      "t": 51.9,
+      "text": "Know that we still have each other",
+      "onset": 51.66,
+      "offset": -0.244,
+      "abs_offset": 0.244,
+      "within_1s2": true
+    },
+    {
+      "t": 54.76,
+      "text": "You can stand under my umbrella",
+      "onset": 54.46,
+      "offset": -0.296,
+      "abs_offset": 0.296,
+      "within_1s2": true
+    },
+    {
+      "t": 58.2,
+      "text": "You can stand under my umbrella",
+      "onset": 57.37,
+      "offset": -0.832,
+      "abs_offset": 0.832,
+      "within_1s2": true
+    },
+    {
+      "t": 61.32,
+      "text": "(Ella, ella, eh, eh, eh)",
+      "onset": 62.07,
+      "offset": 0.752,
+      "abs_offset": 0.752,
+      "within_1s2": true
+    },
+    {
+      "t": 64.85,
+      "text": "Under my umbrella",
+      "onset": 64.9,
+      "offset": 0.054,
+      "abs_offset": 0.054,
+      "within_1s2": true
+    },
+    {
+      "t": 67.02,
+      "text": "(Ella, ella, eh, eh, eh)",
+      "onset": 67.2,
+      "offset": 0.18,
+      "abs_offset": 0.18,
+      "within_1s2": true
+    },
+    {
+      "t": 70.84,
+      "text": "Under my umbrella",
+      "onset": 70.64,
+      "offset": -0.2,
+      "abs_offset": 0.2,
+      "within_1s2": true
+    },
+    {
+      "t": 73.07,
+      "text": "(Ella, ella, eh, eh, eh)",
+      "onset": 72.5,
+      "offset": -0.574,
+      "abs_offset": 0.574,
+      "within_1s2": true
+    },
+    {
+      "t": 77.18,
+      "text": "Under my umbrella",
+      "onset": 77.43,
+      "offset": 0.252,
+      "abs_offset": 0.252,
+      "within_1s2": true
+    },
+    {
+      "t": 79.45,
+      "text": "(Ella, ella, eh, eh, eh)",
+      "onset": 77.43,
+      "offset": -2.018,
+      "abs_offset": 2.018,
+      "within_1s2": false
+    },
+    {
+      "t": 107.19,
+      "text": "You can stand under my umbrella",
+      "onset": 124.6,
+      "offset": 17.41,
+      "abs_offset": 17.41,
+      "within_1s2": false
+    },
+    {
+      "t": 109.86,
+      "text": "(Ella, ella, eh, eh, eh)",
+      "onset": 124.6,
+      "offset": 14.74,
+      "abs_offset": 14.74,
+      "within_1s2": false
+    },
+    {
+      "t": 113.43,
+      "text": "Under my umbrella",
+      "onset": 124.6,
+      "offset": 11.17,
+      "abs_offset": 11.17,
+      "within_1s2": false
+    },
+    {
+      "t": 115.49000000000001,
+      "text": "(Ella, ella, eh, eh, eh)",
+      "onset": 124.6,
+      "offset": 9.11,
+      "abs_offset": 9.11,
+      "within_1s2": false
+    },
+    {
+      "t": 120.04,
+      "text": "Under my umbrella",
+      "onset": 124.6,
+      "offset": 4.56,
+      "abs_offset": 4.56,
+      "within_1s2": false
+    },
+    {
+      "t": 122.31,
+      "text": "(Ella, ella, eh, eh, eh)",
+      "onset": 124.6,
+      "offset": 2.29,
+      "abs_offset": 2.29,
+      "within_1s2": false
+    },
+    {
+      "t": 125.88,
+      "text": "Under my umbrella",
+      "onset": 124.6,
+      "offset": -1.28,
+      "abs_offset": 1.28,
+      "within_1s2": false
+    },
+    {
+      "t": 128.09,
+      "text": "(Ella, ella, eh, eh, eh)",
+      "onset": 124.6,
+      "offset": -3.49,
+      "abs_offset": 3.49,
+      "within_1s2": false
+    },
+    {
+      "t": 133.32,
+      "text": "These fancy things",
+      "onset": 134.34,
+      "offset": 1.016,
+      "abs_offset": 1.016,
+      "within_1s2": true
+    },
+    {
+      "t": 135.27,
+      "text": "Will never come in between",
+      "onset": 135.34,
+      "offset": 0.074,
+      "abs_offset": 0.074,
+      "within_1s2": true
+    },
+    {
+      "t": 138.1,
+      "text": "You're part of my entity",
+      "onset": 138.0,
+      "offset": -0.1,
+      "abs_offset": 0.1,
+      "within_1s2": true
+    },
+    {
+      "t": 141.11,
+      "text": "Here for infinity",
+      "onset": 141.42,
+      "offset": 0.306,
+      "abs_offset": 0.306,
+      "within_1s2": true
+    },
+    {
+      "t": 144.07999999999998,
+      "text": "When the war has took its part",
+      "onset": 144.07,
+      "offset": -0.008,
+      "abs_offset": 0.008,
+      "within_1s2": true
+    },
+    {
+      "t": 147.16,
+      "text": "When the world has dealt its cards",
+      "onset": 147.69,
+      "offset": 0.528,
+      "abs_offset": 0.528,
+      "within_1s2": true
+    },
+    {
+      "t": 150.24,
+      "text": "If the hand is hard",
+      "onset": 150.53,
+      "offset": 0.288,
+      "abs_offset": 0.288,
+      "within_1s2": true
+    },
+    {
+      "t": 153.37,
+      "text": "Together we'll mend your heart",
+      "onset": 153.22,
+      "offset": -0.154,
+      "abs_offset": 0.154,
+      "within_1s2": true
+    },
+    {
+      "t": 156.48,
+      "text": "Because",
+      "onset": 156.46,
+      "offset": -0.024,
+      "abs_offset": 0.024,
+      "within_1s2": true
+    },
+    {
+      "t": 158.29,
+      "text": "When the sun shines, we shine together",
+      "onset": 158.74,
+      "offset": 0.446,
+      "abs_offset": 0.446,
+      "within_1s2": true
+    },
+    {
+      "t": 161.22,
+      "text": "Told you I'll be here forever",
+      "onset": 160.82,
+      "offset": -0.404,
+      "abs_offset": 0.404,
+      "within_1s2": true
+    },
+    {
+      "t": 164.09,
+      "text": "Said I'll always be your friend",
+      "onset": 164.83,
+      "offset": 0.742,
+      "abs_offset": 0.742,
+      "within_1s2": true
+    },
+    {
+      "t": 167.18,
+      "text": "Took an oath and I'm stick it out till the e",
+      "onset": 166.93,
+      "offset": -0.252,
+      "abs_offset": 0.252,
+      "within_1s2": true
+    },
+    {
+      "t": 170.44,
+      "text": "Now that it's raining more than ever",
+      "onset": 170.54,
+      "offset": 0.104,
+      "abs_offset": 0.104,
+      "within_1s2": true
+    },
+    {
+      "t": 173.52,
+      "text": "Know that we still have each other",
+      "onset": 173.2,
+      "offset": -0.32,
+      "abs_offset": 0.32,
+      "within_1s2": true
+    },
+    {
+      "t": 176.4,
+      "text": "You can stand under my umbrella",
+      "onset": 176.7,
+      "offset": 0.296,
+      "abs_offset": 0.296,
+      "within_1s2": true
+    },
+    {
+      "t": 179.77,
+      "text": "You can stand under my umbrella",
+      "onset": 178.89,
+      "offset": -0.882,
+      "abs_offset": 0.882,
+      "within_1s2": true
+    },
+    {
+      "t": 182.64,
+      "text": "(Ella, ella, ee)",
+      "onset": 181.86,
+      "offset": -0.776,
+      "abs_offset": 0.776,
+      "within_1s2": true
+    },
+    {
+      "t": 186.3,
+      "text": "Under my umbrella",
+      "onset": 186.42,
+      "offset": 0.124,
+      "abs_offset": 0.124,
+      "within_1s2": true
+    },
+    {
+      "t": 188.36,
+      "text": "(Ella, ella, wueh)",
+      "onset": 189.1,
+      "offset": 0.744,
+      "abs_offset": 0.744,
+      "within_1s2": true
+    },
+    {
+      "t": 192.49,
+      "text": "You can stand under my umbrella",
+      "onset": 192.5,
+      "offset": 0.006,
+      "abs_offset": 0.006,
+      "within_1s2": true
+    },
+    {
+      "t": 194.35,
+      "text": "(Ella, ella, eeh)",
+      "onset": 194.02,
+      "offset": -0.334,
+      "abs_offset": 0.334,
+      "within_1s2": true
+    },
+    {
+      "t": 198.04,
+      "text": "Under my umbrella",
+      "onset": 199.06,
+      "offset": 1.016,
+      "abs_offset": 1.016,
+      "within_1s2": true
+    },
+    {
+      "t": 200.65,
+      "text": "(Ella, ella, eh, eh, eh)",
+      "onset": 199.06,
+      "offset": -1.594,
+      "abs_offset": 1.594,
+      "within_1s2": false
+    },
+    {
+      "t": 254.39,
+      "text": "It's raining",
+      "onset": 256.32,
+      "offset": 1.93,
+      "abs_offset": 1.93,
+      "within_1s2": false
+    },
+    {
+      "t": 256.15,
+      "text": "Ooh, baby it's raining",
+      "onset": 256.32,
+      "offset": 0.17,
+      "abs_offset": 0.17,
+      "within_1s2": true
+    },
+    {
+      "t": 259.23,
+      "text": "You can always come into me, come into me",
+      "onset": 257.46,
+      "offset": -1.766,
+      "abs_offset": 1.766,
+      "within_1s2": false
+    },
+    {
+      "t": 266.13,
+      "text": "It's raining",
+      "onset": 266.19,
+      "offset": 0.062,
+      "abs_offset": 0.062,
+      "within_1s2": true
+    },
+    {
+      "t": 268.8,
+      "text": "Ooh, baby it's raining",
+      "onset": 266.95,
+      "offset": -1.848,
+      "abs_offset": 1.848,
+      "within_1s2": false
+    },
+    {
+      "t": 271.81,
+      "text": "You can always come into me, come into me",
+      "onset": 272.06,
+      "offset": 0.246,
+      "abs_offset": 0.246,
+      "within_1s2": true
+    }
+  ],
+  "instrumental_gaps": [
+    {
+      "start": 79.45,
+      "end": 107.19,
+      "len": 27.74,
+      "prev": "(Ella, ella, eh, eh, eh)",
+      "next": "You can stand under my umbrella"
+    },
+    {
+      "start": 200.65,
+      "end": 254.39,
+      "len": 53.74,
+      "prev": "(Ella, ella, eh, eh, eh)",
+      "next": "It's raining"
+    },
+    {
+      "start": 259.23,
+      "end": 266.13,
+      "len": 6.9,
+      "prev": "You can always come into me, come into m",
+      "next": "It's raining"
+    }
+  ],
+  "lrc_count": 62
+}

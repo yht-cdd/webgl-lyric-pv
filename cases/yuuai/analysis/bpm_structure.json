@@ -1,0 +1,102 @@
+{
+  "duration": 260.48,
+  "sample_rate": 32000,
+  "band_share_pct": {
+    "sub": 18.42,
+    "bass": 24.99,
+    "lowmid": 36.99,
+    "mid": 11.65,
+    "pres": 4.85,
+    "air": 2.49
+  },
+  "bpm_candidates": [
+    {
+      "bpm": 79.79,
+      "grid_rmse": 0.2606
+    },
+    {
+      "bpm": 53.19,
+      "grid_rmse": 0.2957
+    },
+    {
+      "bpm": 53.57,
+      "grid_rmse": 0.3004
+    },
+    {
+      "bpm": 80.65,
+      "grid_rmse": 0.3219
+    },
+    {
+      "bpm": 163.04,
+      "grid_rmse": 0.295
+    }
+  ],
+  "best_grid": {
+    "bpm": 105.63,
+    "bar_sec": 2.272,
+    "rmse": 0.2124
+  },
+  "boundaries": [
+    {
+      "t": 4.0,
+      "delta_db": 60.09
+    },
+    {
+      "t": 12.0,
+      "delta_db": -4.27
+    },
+    {
+      "t": 20.5,
+      "delta_db": -12.62
+    },
+    {
+      "t": 30.0,
+      "delta_db": 11.28
+    },
+    {
+      "t": 36.5,
+      "delta_db": 11.01
+    },
+    {
+      "t": 96.0,
+      "delta_db": -3.16
+    },
+    {
+      "t": 103.0,
+      "delta_db": -3.85
+    },
+    {
+      "t": 129.5,
+      "delta_db": -3.46
+    },
+    {
+      "t": 139.0,
+      "delta_db": 3.76
+    },
+    {
+      "t": 147.0,
+      "delta_db": -3.03
+    },
+    {
+      "t": 171.5,
+      "delta_db": -3.66
+    },
+    {
+      "t": 239.0,
+      "delta_db": -5.57
+    },
+    {
+      "t": 246.5,
+      "delta_db": -3.54
+    },
+    {
+      "t": 257.0,
+      "delta_db": -3.04
+    }
+  ],
+  "hits_count": {
+    "kick": 225,
+    "snare": 200,
+    "hihat": 199
+  }
+}
