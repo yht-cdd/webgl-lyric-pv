@@ -24,7 +24,7 @@ export function makeS03(): Scene {
 
   // 天台地面（半光泽，不用真反射保性能）
   const groundMat = watercolorMat({
-    base: 0x14202e, shadow: 0x05090f, light: 0x5d8fb0, rim: 0.5, grain: 0.35, steps: 5,
+    base: 0x1e2e42, shadow: 0x0a121c, light: 0x8fc0e0, rim: 0.5, grain: 0.35, steps: 5,
     fogNear: 40, fogFar: 160,
   });
   const ground = new THREE.Mesh(new THREE.PlaneGeometry(300, 300), groundMat);
@@ -32,20 +32,26 @@ export function makeS03(): Scene {
   ground.position.y = -1.6;
   root.add(ground);
 
-  // 湿面高光条（模拟倒影，低成本）
+  // 湿面反光：碎、小、随机，避免被读成斑马线
   const sheenMat = new THREE.ShaderMaterial({
     transparent: true, depthWrite: false, side: THREE.DoubleSide, blending: THREE.AdditiveBlending,
-    uniforms: { uColor: { value: new THREE.Color(0x6fc8ff) }, uOpacity: { value: 0.18 } },
+    uniforms: { uColor: { value: new THREE.Color(0x6fc8ff) }, uOpacity: { value: 0.1 } },
     vertexShader: `varying vec2 vUv; void main(){ vUv=uv; gl_Position=projectionMatrix*modelViewMatrix*vec4(position,1.0); }`,
     fragmentShader: `uniform vec3 uColor; uniform float uOpacity; varying vec2 vUv;
-      void main(){ float a = smoothstep(0.0,0.5,vUv.y)*(1.0-smoothstep(0.5,1.0,vUv.y)); gl_FragColor=vec4(uColor, a*uOpacity); }`,
+      void main(){
+        vec2 d = vUv - 0.5;
+        float a = (1.0 - smoothstep(0.18, 0.5, abs(d.x))) * (1.0 - smoothstep(0.1, 0.5, abs(d.y)));
+        gl_FragColor = vec4(uColor, a * uOpacity);
+      }`,
   });
-  for (let i = 0; i < 14; i++) {
-    const w = 2 + rnd(i * 1.7) * 9;
-    const g = new THREE.PlaneGeometry(w, 12);
+  for (let i = 0; i < 26; i++) {
+    const w = 0.7 + rnd(i * 1.7) * 2.6;
+    const l = 2.2 + rnd(i * 2.9) * 5.5;
+    const g = new THREE.PlaneGeometry(w, l);
     const m = new THREE.Mesh(g, sheenMat);
     m.rotation.x = -Math.PI / 2;
-    m.position.set((rnd(i * 3.1) - 0.5) * 60, -1.55, (rnd(i * 5.3) - 0.5) * 60);
+    m.rotation.z = rnd(i * 6.1) * Math.PI;
+    m.position.set((rnd(i * 3.1) - 0.5) * 46, -1.54, (rnd(i * 5.3) - 0.5) * 46);
     root.add(m);
   }
 
@@ -73,14 +79,14 @@ export function makeS03(): Scene {
   // 天依蓝蝶群
   const swarm = [];
   for (let i = 0; i < 20; i++) {
-    const b = makeButterfly(0.7 + rnd(i * 2.3) * 0.5, 0x66ccff);
+    const b = makeButterfly(0.38 + rnd(i * 2.3) * 0.3, 0x4fc0ff);
     b.group.position.set((rnd(i * 3.1) - 0.5) * 24, 1 + rnd(i * 4.7) * 10, (rnd(i * 5.3) - 0.5) * 24);
     root.add(b.group);
     swarm.push({ b, ph: rnd(i * 7.1) * 10, ax: rnd(i * 8.3) * 6 + 2, az: rnd(i * 9.7) * 6 + 2 });
   }
 
   // 主角琉璃蝶
-  const hero = makeButterfly(1.5, 0xbde8ff);
+  const hero = makeButterfly(1.15, 0x7fd8ff);
   hero.group.position.set(0, 4, 4);
   root.add(hero.group);
 
@@ -179,12 +185,12 @@ export function makeS03(): Scene {
       const warm = smoothstep(79, 86, t);
       return {
         ...DG,
-        exposure: lerp(0.92, 1.12, warm),
-        saturation: lerp(0.86, 1.04, warm),
-        vignette: 0.52 - warm * 0.14,
+        exposure: lerp(1.1, 1.24, warm),
+        saturation: lerp(0.95, 1.08, warm),
+        vignette: 0.4 - warm * 0.1,
         grain: 0.08,
-        halation: 0.16 + warm * 0.22,
-        split: lerp(0.9, 0.4, warm),
+        halation: 0.18 + warm * 0.22,
+        split: lerp(0.85, 0.4, warm),
         fade: 0,
         fadeColor: 0x07101c,
       };

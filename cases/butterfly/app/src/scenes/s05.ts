@@ -30,10 +30,10 @@ export function makeS05(): Scene {
   sun.position.set(-30, 26, -180);
   root.add(sun);
 
-  // 云海（3 层）
-  const seaA = makeClouds(18, 150, 0xffc9a0, 8);
-  const seaB = makeClouds(14, 110, 0xffd8b8, 2);
-  const seaC = makeClouds(10, 70, 0xffe6cc, -6);
+  // 云海（3 层）——暗部必须给暖色，否则背光面会发蓝，与晚霞冲突
+  const seaA = makeClouds(18, 150, 0xffc9a0, 8, 0xb8705a);
+  const seaB = makeClouds(14, 110, 0xffd8b8, 2, 0xc07f5f);
+  const seaC = makeClouds(10, 70, 0xffe6cc, -6, 0xca8f6a);
   root.add(seaA, seaB, seaC);
 
   // 晶体山
@@ -45,9 +45,9 @@ export function makeS05(): Scene {
   const crystalData: { base: THREE.Vector3; scale: number; rot: number }[] = [];
   for (let i = 0; i < 22; i++) {
     const a = rnd(i * 1.7) * Math.PI * 2;
-    const r = 34 + rnd(i * 3.1) * 62;
-    const h = 12 + rnd(i * 5.3) * 34;
-    const g = new THREE.ConeGeometry(4 + rnd(i * 7.7) * 7, h, 5 + Math.floor(rnd(i * 9.1) * 3));
+    const r = 58 + rnd(i * 3.1) * 72;      // 外移，避免怼在镜头上
+    const h = 9 + rnd(i * 5.3) * 20;       // 降高度
+    const g = new THREE.ConeGeometry(2.6 + rnd(i * 7.7) * 4, h, 5 + Math.floor(rnd(i * 9.1) * 3));
     const m = new THREE.Mesh(g, crystalMat);
     const x = Math.cos(a) * r;
     const z = Math.sin(a) * r;

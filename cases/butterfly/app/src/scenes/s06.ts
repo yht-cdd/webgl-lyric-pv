@@ -28,7 +28,7 @@ export function makeS06(): Scene {
     fogNear: 100, fogFar: 300,
   });
   const book = new THREE.Group();
-  book.position.set(0, 0, 0);
+  book.position.set(0, 0.3, 0);   // 必须高于桌面 -0.4 加上页面下凹量
 
   for (const sx of [-1, 1]) {
     const g = new THREE.PlaneGeometry(19, 27, 18, 22);
@@ -37,9 +37,11 @@ export function makeS06(): Scene {
       const x = pos.getX(i) / 19;
       const y = pos.getY(i) / 27;
       // 书页中间微微下凹 + 边缘翘起
-      const sag = -Math.cos(x * Math.PI) * 0.5;
-      const curl = Math.pow(Math.abs(x), 3) * 0.9;
-      pos.setZ(i, sag + curl + Math.sin(y * 4) * 0.04);
+      // 书脊略低、页边翘起。注意：整页必须始终高于桌面（desk y=-0.4），
+      // 否则中间沉下去会被桌面遮住，两页会被看成四条白带。
+      const sag = -Math.cos(x * Math.PI) * 0.13;
+      const curl = Math.pow(Math.abs(x), 3) * 0.22;
+      pos.setZ(i, sag + curl + Math.sin(y * 4) * 0.03);
     }
     pos.needsUpdate = true;
     g.computeVertexNormals();
