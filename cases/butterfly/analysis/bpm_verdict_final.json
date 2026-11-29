@@ -1,0 +1,63 @@
+{
+  "forced_ranges": [
+    {
+      "n": 342,
+      "med": 0.44,
+      "bpm": 136.36,
+      "cv": 1.15,
+      "first": 35.43,
+      "last": 187.16,
+      "range": "125-145"
+    },
+    {
+      "n": 406,
+      "med": 0.49,
+      "bpm": 122.45,
+      "cv": 0.62,
+      "first": 5.81,
+      "last": 204.36,
+      "range": "120-126"
+    },
+    {
+      "n": 424,
+      "med": 0.5,
+      "bpm": 120.0,
+      "cv": 0.82,
+      "first": 1.43,
+      "last": 212.72,
+      "range": "115-125"
+    },
+    {
+      "n": 342,
+      "med": 0.44,
+      "bpm": 136.36,
+      "cv": 1.15,
+      "first": 35.43,
+      "last": 187.16,
+      "range": "70-200"
+    }
+  ],
+  "hit_ratio": [
+    {
+      "bpm": 120.0,
+      "ratio": 5.82,
+      "phase": 0.035
+    },
+    {
+      "bpm": 121.0,
+      "ratio": 5.047,
+      "phase": 0.452
+    },
+    {
+      "bpm": 131.0,
+      "ratio": 4.884,
+      "phase": 0.374
+    }
+  ],
+  "dp_actual_ratio": 5.899,
+  "dp_bpm": 120.0,
+  "dp_beats": 445,
+  "bar_sec_120": 2.0,
+  "bar_frames60_120": 120.0,
+  "image": "D:\\.AI视频模型\\analysis\\butterfly\\bpm_final_compare.png"
+}

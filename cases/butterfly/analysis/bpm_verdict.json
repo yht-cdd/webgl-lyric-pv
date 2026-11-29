@@ -1,0 +1,109 @@
+{
+  "audio_duration": 215.504,
+  "lrc_end_tag": 215.584,
+  "duration_delta": 0.08,
+  "kick_count": 121,
+  "kick_median_ioi": 0.496,
+  "word_interval_check": {
+    "median_word_ioi": 0.35,
+    "if_8th_note_bpm": 85.71,
+    "if_16th_note_bpm": 42.86,
+    "if_quarter_note_bpm": 171.43
+  },
+  "top8_bpm_candidates": [
+    {
+      "bpm": 132.25,
+      "lrc": 0.0941,
+      "kick": 0.1033,
+      "bar": 0.342,
+      "score": 0.1474
+    },
+    {
+      "bpm": 135.0,
+      "lrc": 0.11,
+      "kick": 0.0985,
+      "bar": 0.3681,
+      "score": 0.157
+    },
+    {
+      "bpm": 132.5,
+      "lrc": 0.1114,
+      "kick": 0.1187,
+      "bar": 0.3314,
+      "score": 0.1583
+    },
+    {
+      "bpm": 130.25,
+      "lrc": 0.1218,
+      "kick": 0.1124,
+      "bar": 0.3238,
+      "score": 0.1584
+    },
+    {
+      "bpm": 126.75,
+      "lrc": 0.0987,
+      "kick": 0.1105,
+      "bar": 0.385,
+      "score": 0.1607
+    },
+    {
+      "bpm": 130.0,
+      "lrc": 0.1067,
+      "kick": 0.122,
+      "bar": 0.3894,
+      "score": 0.1694
+    },
+    {
+      "bpm": 134.75,
+      "lrc": 0.1119,
+      "kick": 0.1163,
+      "bar": 0.3944,
+      "score": 0.1701
+    },
+    {
+      "bpm": 130.5,
+      "lrc": 0.1007,
+      "kick": 0.1219,
+      "bar": 0.4145,
+      "score": 0.1719
+    }
+  ],
+  "hypothesis_compare": [
+    {
+      "bpm": 121.0,
+      "lrc_ms": 143.1,
+      "kick_ms": 127.7,
+      "bar_ms": 405.5,
+      "bar_sec": 1.9835,
+      "bar_frames60": 119.01,
+      "total_bars": 108.65
+    },
+    {
+      "bpm": 131.0,
+      "lrc_ms": 91.5,
+      "kick_ms": 107.8,
+      "bar_ms": 498.6,
+      "bar_sec": 1.8321,
+      "bar_frames60": 109.92,
+      "total_bars": 117.63
+    },
+    {
+      "bpm": 120.5,
+      "lrc_ms": 110.4,
+      "kick_ms": 118.9,
+      "bar_ms": 488.3,
+      "bar_sec": 1.9917,
+      "bar_frames60": 119.5,
+      "total_bars": 108.2
+    },
+    {
+      "bpm": 122.0,
+      "lrc_ms": 120.7,
+      "kick_ms": 130.3,
+      "bar_ms": 624.0,
+      "bar_sec": 1.9672,
+      "bar_frames60": 118.03,
+      "total_bars": 109.55
+    }
+  ]
+}

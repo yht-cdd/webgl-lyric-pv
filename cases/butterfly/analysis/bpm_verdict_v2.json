@@ -1,0 +1,124 @@
+{
+  "audio_duration": 215.504,
+  "kick_count": 105,
+  "kick_ioi_top10": [
+    {
+      "ioi_sec": 0.5,
+      "count": 14,
+      "bpm_if_beat": 120.0
+    },
+    {
+      "ioi_sec": 1.08,
+      "count": 7,
+      "bpm_if_beat": 55.6
+    },
+    {
+      "ioi_sec": 1.3,
+      "count": 7,
+      "bpm_if_beat": 46.2
+    },
+    {
+      "ioi_sec": 0.48,
+      "count": 4,
+      "bpm_if_beat": 125.0
+    },
+    {
+      "ioi_sec": 0.58,
+      "count": 4,
+      "bpm_if_beat": 103.4
+    },
+    {
+      "ioi_sec": 1.44,
+      "count": 4,
+      "bpm_if_beat": 41.7
+    },
+    {
+      "ioi_sec": 0.36,
+      "count": 3,
+      "bpm_if_beat": 166.7
+    },
+    {
+      "ioi_sec": 0.72,
+      "count": 3,
+      "bpm_if_beat": 83.3
+    },
+    {
+      "ioi_sec": 0.92,
+      "count": 3,
+      "bpm_if_beat": 65.2
+    },
+    {
+      "ioi_sec": 1.28,
+      "count": 3,
+      "bpm_if_beat": 46.9
+    }
+  ],
+  "pulse_scan_top10": [
+    {
+      "bpm": 126.0,
+      "score": 2.567,
+      "phase": 0.0714,
+      "n_beats": 452
+    },
+    {
+      "bpm": 112.0,
+      "score": 2.417,
+      "phase": 0.4339,
+      "n_beats": 401
+    },
+    {
+      "bpm": 120.0,
+      "score": 1.6375,
+      "phase": 0.22,
+      "n_beats": 430
+    },
+    {
+      "bpm": 115.5,
+      "score": 1.4751,
+      "phase": 0.1351,
+      "n_beats": 414
+    },
+    {
+      "bpm": 132.0,
+      "score": 1.4295,
+      "phase": 0.0727,
+      "n_beats": 473
+    },
+    {
+      "bpm": 119.0,
+      "score": 1.1883,
+      "phase": 0.4891,
+      "n_beats": 426
+    },
+    {
+      "bpm": 114.0,
+      "score": 1.1859,
+      "phase": 0.4105,
+      "n_beats": 408
+    },
+    {
+      "bpm": 126.5,
+      "score": 1.184,
+      "phase": 0.0711,
+      "n_beats": 454
+    },
+    {
+      "bpm": 112.5,
+      "score": 1.1678,
+      "phase": 0.3467,
+      "n_beats": 403
+    },
+    {
+      "bpm": 122.5,
+      "score": 1.1664,
+      "phase": 0.0049,
+      "n_beats": 439
+    }
+  ],
+  "best": {
+    "bpm": 126.0,
+    "score": 2.567,
+    "phase": 0.0714,
+    "n_beats": 452
+  }
+}

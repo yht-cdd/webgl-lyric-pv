@@ -1,0 +1,94 @@
+{
+  "runs": [
+    {
+      "label": "alpha=10 range=70-200",
+      "n_beats": 432,
+      "median_interval": 0.49,
+      "bpm": 122.45,
+      "std": 0.0299,
+      "cv_pct": 6.1,
+      "first": 0.81,
+      "last": 213.93
+    },
+    {
+      "label": "alpha=10 range=100-180",
+      "n_beats": 432,
+      "median_interval": 0.49,
+      "bpm": 122.45,
+      "std": 0.0299,
+      "cv_pct": 6.1,
+      "first": 0.81,
+      "last": 213.93
+    },
+    {
+      "label": "alpha=30 range=70-200",
+      "n_beats": 429,
+      "median_interval": 0.5,
+      "bpm": 120.0,
+      "std": 0.0171,
+      "cv_pct": 3.42,
+      "first": 0.81,
+      "last": 214.23
+    },
+    {
+      "label": "alpha=30 range=100-180",
+      "n_beats": 429,
+      "median_interval": 0.5,
+      "bpm": 120.0,
+      "std": 0.0171,
+      "cv_pct": 3.42,
+      "first": 0.81,
+      "last": 214.23
+    },
+    {
+      "label": "alpha=100 range=70-200",
+      "n_beats": 426,
+      "median_interval": 0.5,
+      "bpm": 120.0,
+      "std": 0.0061,
+      "cv_pct": 1.22,
+      "first": 0.81,
+      "last": 212.72
+    },
+    {
+      "label": "alpha=100 range=100-180",
+      "n_beats": 426,
+      "median_interval": 0.5,
+      "bpm": 120.0,
+      "std": 0.0061,
+      "cv_pct": 1.22,
+      "first": 0.81,
+      "last": 212.72
+    },
+    {
+      "label": "alpha=300 range=70-200",
+      "n_beats": 424,
+      "median_interval": 0.5,
+      "bpm": 120.0,
+      "std": 0.0041,
+      "cv_pct": 0.82,
+      "first": 1.43,
+      "last": 212.72
+    },
+    {
+      "label": "alpha=300 range=100-180",
+      "n_beats": 424,
+      "median_interval": 0.5,
+      "bpm": 120.0,
+      "std": 0.0041,
+      "cv_pct": 0.82,
+      "first": 1.43,
+      "last": 212.72
+    }
+  ],
+  "chosen": {
+    "label": "alpha=300 range=70-200",
+    "n_beats": 424,
+    "median_interval": 0.5,
+    "bpm": 120.0,
+    "std": 0.0041,
+    "cv_pct": 0.82,
+    "first": 1.43,
+    "last": 212.72
+  }
+}
