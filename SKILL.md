@@ -86,15 +86,21 @@ description: 用 Three.js/WebGL 制作音乐动态歌词 PV（音乐可视化短
 阶段 0  音频实测        → references/01-audio-analysis.md
 阶段 1  情绪校准        → references/04-emotion.md
 阶段 2  结构与分镜      → references/02-shot-design.md
+阶段 2.5 规格成文       → references/09-prompt-spec.md（八层分镜 + 九章结构，成稿前必读）
 阶段 3  WebGL 场景     → references/03-webgl-recipes.md
 阶段 3.5 多场景调度    → references/08-multi-scene.md（3 个空间以上时必读）
-阶段 4  程序化建模      → references/07-procedural-modeling.md
+阶段 3.6 性能基准      → references/11-webgl-benchmark.md（有 3D 大场景 / 集显 / 无头渲染时必读）
+阶段 4  建模与资产      → references/07-procedural-modeling.md；要现成素材看 references/10-cc0-assets.md
 阶段 5  卡点与时间线    → references/01-audio-analysis.md §4
 阶段 6  验收            → references/05-aesthetic-rules.md
 阶段 7  独立终检        → references/06-review.md
 ```
 
 阶段 0、1 的产物是**硬约束**，后面所有阶段都要回查。阶段 0 不过，不要开始阶段 2。
+
+阶段 2.5 是蝴蝶项目补上的一环：**分镜表写得太粗，返工率会翻倍**（14 镜一行表 → 3 次返工；48 镜八层 → 0 次）。规格定稿前先跑 `09` 末尾的 10 项自检。
+
+阶段 3.6 同理：`transmission`、`InstancedMesh`、色彩空间这三个坑，不实测就会在成片阶段才暴露。
 
 ---
 

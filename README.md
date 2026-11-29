@@ -1,10 +1,12 @@
 # webgl-lyric-pv
 
-用 Three.js / WebGL 制作音乐动态歌词 PV 的**完整方法论 + 可安装 Skill + 两个实战案例**。
+用 Three.js / WebGL 制作音乐动态歌词 PV 的**完整方法论 + 可安装 Skill + 三个实战案例 + 提示词规格标准**。
 
 从「一首歌」到「一支作品级 3D 歌词 PV」：音频实测 → 情绪校准 → 分镜 → WebGL 质感 → 多场景调度 → 验收。
 
 所有画面由代码生成，无视频、无位图序列、无外部 3D 模型。一帧是时间 `t` 的纯函数。
+
+仓库同时收录三份**工程方法论文档**：`09` 提示词该写多细（八层分镜标准）、`10` CC0 资产怎么找与验证、`11` WebGL 性能怎么测（含五个实测踩坑）。
 
 ---
 
@@ -16,6 +18,8 @@
 | **配方库** | `recipes/` | 水面/雨/雾/丁达尔/景深/辉光/字体，含可直接复制的 GLSL |
 | **案例 A** | `cases/umbrella/` | 《Umbrella》Ember Island & Matte Remix：4 版方案 + 4 张图表 + 全部分析脚本 |
 | **案例 B** | `cases/yuuai/` | 《雨爱》杨丞琳：实测校正版工程提示词 + 分析数据 |
+| **案例 C** | `cases/butterfly/` | 《蝴蝶》洛天依：**48 镜八层完整规格** + 四轮 BPM 定案 + 逐字 LRC + 源音频 |
+| **规格范例** | `specs/human-v1/` | 非歌词类：《2050 人类基座模型》纪录片 PV 的技术校验 + CC0 资产清单 + 基准脚本 |
 
 两个案例都不是「好看的截图」，是**实测数据 + 可复现脚本 + 分镜表 + 验收标准**。
 
@@ -56,9 +60,9 @@ cp -r webgl-lyric-pv ~/.config/opencode/skills/          # OpenCode
 
 ---
 
-## 两个案例证明了什么
+## 三个案例证明了什么
 
-同一个方法论，用在两首完全不同的歌上，都测出了**原方案没测到的东西**：
+同一个方法论，用在三首完全不同的歌上，每次都测出**原方案没测到的东西**：
 
 | 项目 | 原方案以为 | 实测 |
 |---|---|---|
@@ -69,10 +73,14 @@ cp -r webgl-lyric-pv ~/.config/opencode/skills/          # OpenCode
 | 雨爱 BPM | 72–74 | **79.0** |
 | 雨爱「副歌爆发」 | 0:51 | **0:40**（鼓组进入，不是人声） |
 | 雨爱「2:04 乐器瞬间抽离」 | 存在 | **不存在**（全曲动态范围只有 2dB） |
+| 蝴蝶 BPM | **131** | **120.00** |
+| 蝴蝶「走吧 57.31 = 副歌起点」 | 副歌起点 | **导歌末尾弱起**，鼓组在 60.000s（第 31 小节第 1 拍）才全开 |
+| 蝴蝶「167s = 全曲最高能量」 | 最高能量 | 167s 是**最大跃升点 +13.4dB**，最高 RMS 在 **176s** |
+| 蝴蝶「用 2–6kHz 驱动光尘」 | 可行 | 该频段只占 **5.6%**，改用 800–2500Hz（27.7%） |
 
-最后一条最有价值：原方案想用「音乐变安静」来表现抽离，实测发现音乐根本没变安静——只能改用**画面收缩**。这一条如果没测，整段会做成和音乐对抗的画面。
+雨爱那条最有价值：原方案想用「音乐变安静」表现抽离，实测发现音乐根本没变安静——只能改用**画面收缩**。没测就会做成和音乐对抗的画面。
 
-两首歌的 BPM 恰好都是 79，bar 长度、帧数换算可以共用一套参数。
+蝴蝶那条代价最大：**131 与 120 差 9.2%，在 215.5 秒上会累积 18 秒相位漂移**，整条时间轴会彻底错位。三首歌三套参数，Umbrella 79 / 雨爱 79 / 蝴蝶 120，**不能复用**。
 
 ---
 
@@ -89,7 +97,10 @@ webgl-lyric-pv/
 │  ├─ 05-aesthetic-rules.md      R/Q/S/C/P 判例 + 量化验收总表
 │  ├─ 06-review.md               分阶段 gate、独立终检、假通过识别
 │  ├─ 07-procedural-modeling.md  代码建模（无 Blender）
-│  └─ 08-multi-scene.md          多场景调度（3 个空间以上必读）
+│  ├─ 08-multi-scene.md          多场景调度（3 个空间以上必读）
+│  ├─ 09-prompt-spec.md          提示词规格标准：八层分镜 / 数值与方向分离 / 九章结构
+│  ├─ 10-cc0-assets.md           CC0 资产调研：Poly Haven API 与直链 / 已验证清单
+│  └─ 11-webgl-benchmark.md      WebGL 性能基准：三档对照法 + 五个实测坑
 ├─ templates/
 │  ├─ analyze_audio.py           可跑：numpy 版音频分析
 │  ├─ shot-table.md              分镜表模板
@@ -97,9 +108,14 @@ webgl-lyric-pv/
 ├─ recipes/                      质感配方（含可复制的 GLSL）
 │  ├─ 01~08-*.md
 │  └─ code/
-└─ cases/
-   ├─ umbrella/                  方案 v2–v5 + 图表 + 数据 + 脚本
-   └─ yuuai/                     工程提示词 + 分析
+├─ cases/
+│  ├─ umbrella/                  方案 v2–v5 + 图表 + 数据 + 脚本 + 音频 + 歌词
+│  ├─ yuuai/                    工程提示词 + 分析 + 音频 + 逐字 LRC
+│  └─ butterfly/                48 镜规格 + BPM 定案四轮记录 + 拍点 + 音频 + 歌词
+└─ specs/
+   └─ human-v1/                  非歌词类范例：纪录片 PV 技术校验 + 基准脚本
+      ├─ 补充方案_技术校验与CC0资产引用.md
+      └─ tools/bench-materials.ts, bench-ibl.ts
 ```
 
 ---
@@ -136,32 +152,51 @@ python templates/analyze_audio.py analysis.wav out/
 | `Math.random()` | 导出不可复现 | `hash(seed)` |
 | 用高频驱动主力效 | 几乎没反应 | 先测频段占比 |
 | 赛博/碎裂/霓虹套在任何歌上 | 情绪错位 | 先做情绪校准 |
+| **`transmission` 大面积使用** | 帧时间 +54ms（是 IBL 的 77 倍） | 常规镜头 CubeMap+Fresnel 假反射，仅特写启用 |
+| **`InstancedMesh` 在无头 Chrome** | **只渲染第一个实例**，但 triangles 计数正常 | 合并几何（bake）；需逐帧改变换的用独立 Mesh |
+| **ShaderMaterial 不做色彩空间转换** | 整片发暗，调 exposure 救不回 | 后处理末尾手动 linear→sRGB |
+| **光方向用 world space、法线用 view space** | 转个角度就变暗 | `L = normalize((viewMatrix * vec4(uLightDir,0)).xyz)` |
+| **file:// 下用 AnalyserNode** | `createMediaElementSource` 抛同源错误 | 离线预计算特征表，运行时查表插值 |
+| **`backdrop-filter: blur()` 逐帧渲染** | 面板背景不模糊或整块变黑 | 预模糊分层贴图，或半透明纯色+高光边 |
+| **相机 y 低于地形起伏** | 画面纯黑（HUD 正常） | 降振幅 / 抬机位 / `y = max(y, terrain(x,z)+0.4)` |
+| **PMREM 在 useFrame 里重建** | 每帧多 21.7ms | 挂载时 `useMemo` 一次生成并缓存 |
 
 ---
 
 ## 案例音频与歌词
 
-两个案例的**完整源音频与 LRC 已随仓库提供**，可直接复现全部分析：
+三个案例的**完整源音频与 LRC 已随仓库提供**（Git LFS），可直接复现全部分析：
 
 | 案例 | 音频 | LRC | 时长 |
 |---|---|---|---|
-| Umbrella | `cases/umbrella/audio/umbrella.mp3`（MP3 320kbps / 10.9MB） | `cases/umbrella/lyrics/umbrella.lrc`（行级）、`umbrella_enhanced.lrc`（逐字） | 285.68s |
-| 雨爱 | `cases/yuuai/audio/yuuai.mp3`（MP3 320kbps / 9.94MB） | `cases/yuuai/雨爱 - 杨丞琳.lrc`（行级） | 260.48s |
+| Umbrella | `cases/umbrella/audio/umbrella.mp3`（10.9MB） | `lyrics/umbrella.lrc`（行级）、`umbrella_enhanced.lrc`（逐字） | 285.68s |
+| 雨爱 | `cases/yuuai/audio/yuuai.mp3`（9.94MB） | `雨爱_enhanced.lrc`（逐字）、`雨爱 - 杨丞琳.lrc`（行级） | 260.48s |
+| 蝴蝶 | `cases/butterfly/audio/butterfly.mp3`（4.93MB） | `蝴蝶_enhanced.lrc`（逐字，`[bpm]` 已校正为 120.00） | 215.504s |
+
+蝴蝶另附 `video/` 两件套：原版参考 PV（17.4MB）与场景样片（5.5MB），同样走 LFS。
+
+**clone 需要装 git-lfs**；不装 LFS 时音频/视频是指针文件，直接点 raw 链接下载不受影响：
+
+```
+https://github.com/yht-cdd/webgl-lyric-pv/raw/main/cases/butterfly/audio/butterfly.mp3
+```
 
 重新跑分析：
 
 ```bash
-# 1) 转单声道 32kHz
-ffmpeg -i cases/umbrella/audio/umbrella.mp3 -ac 1 -ar 32000 -c:a pcm_s16le cases/umbrella/umbrella_32k_mono.wav
+# 1) 转单声道（蝴蝶用 24kHz 以便 120fps 特征表整除）
+ffmpeg -i cases/butterfly/audio/butterfly.mp3 -ac 1 -ar 24000 -c:a pcm_s16le bwav.wav
 
 # 2) 跑分析
-python templates/analyze_audio.py cases/umbrella/umbrella_32k_mono.wav cases/umbrella/data
+python templates/analyze_audio.py bwav.wav cases/butterfly/data
 ```
 
-已预计算的数据文件（`envelope_60fps.json`、`structure_final.json`、`bpm_v2.json`）在 `cases/*/data/` 与 `cases/yuuai/analysis/`，不必重跑也能直接用。
+已预计算的数据文件在 `cases/*/data/` 与 `cases/*/analysis/`，不必重跑也能直接用。蝴蝶的 `analysis/envelope_60fps.json` 可直接作为运行时特征表雏形。
 
 ---
 
 ## 免责
 
-案例中的歌曲版权归原作者及词曲版权方所有。本仓库仅包含分析方法、实测数据与工程方案，不含音频文件。
+案例中的歌曲、歌词、原版 PV 版权归原作者及词曲版权方所有。仓库内音频与视频**仅用于技术研究与时间轴对齐复现**，不构成对原作品的分发授权。若权利人要求下架，请告知删除。
+
+`specs/human-v1/` 引用的《壱雫空》题面来自 `Wendystar0628/AI-All-Round-Bench`，本仓库只提炼其规格结构、未复制题面正文。
